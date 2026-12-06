@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vol d’initiation – CVVFR</title>
+  <meta name="description" content="Faites un vol d'initiation en planeur près de Fontainebleau. 20-30 minutes, tarifs dès 120 €. Réservez votre baptême de l'air.">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">CVV<span>FR</span></a>
+      <button class="menu-toggle" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰ Menu</button>
+            <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="vol-initiation.html" class="active">Vol d'initiation</a>
+        <a href="flotte.html">Notre flotte</a>
+        <a href="ecole.html">École</a>
+        <a href="stages.html">Stages</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="8jours.html">8 Jours</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <h1>Vol d’initiation</h1>
+    <p>Découvrez le vol à voile en 20 à 30 minutes</p>
+  </div>
+
+  <div class="content">
+    <h2>Le vol d’initiation</h2>
+    <p>Pour découvrir le vol à voile, le mieux est de faire un vol d’initiation dans un de nos planeurs école. D’une durée de vingt à trente minutes, il permet de donner un aperçu des sensations du vol en planeur : voler comme un oiseau dans le silence, découvrir notre belle région et profiter d’un panorama exceptionnel.</p>
+    <p>Vous découvrirez avec un de nos pilotes expérimentés la liberté de voler en synergie avec la nature. Vous bénéficierez d’un briefing avant votre vol ainsi qu’une présentation du planeur.</p>
+    <p>Et si ce vol vous a plu, vous pouvez continuer la découverte et débuter une formation de pilote avec un stage !</p>
+
+    <h2>Tarifs</h2>
+    <div class="cards" style="margin: 1.5rem 0;">
+      <div class="card">
+        <div class="number">150 €</div>
+        <h3>Adulte</h3>
+        <p>Environ 20 à 30 minutes de vol</p>
+      </div>
+      <div class="card">
+        <div class="number">120 €</div>
+        <h3>Moins de 25 ans</h3>
+        <p>Tarif préférentiel</p>
+      </div>
+    </div>
+
+    <h2>Acheter et programmer votre vol</h2>
+    <p>Vous pouvez réserver un vol pour vous-même ou bien pour offrir (cadeau de Noël, anniversaire…). La personne qui reçoit le bon pourra convenir de la date de son vol en contactant le club.</p>
+    <p style="margin-top: 1.5rem;">
+      <a href="https://www.cvvfr.org/boutique-paiement-en-ligne/" target="_blank" rel="noopener" class="btn">Payer / Réserver en ligne →</a>
+    </p>
+
+    <h2>Quand venir voler ?</h2>
+    <p>Notre activité est saisonnière et fonction de la météo. Elle commence le <strong>1er mars</strong> et se termine le <strong>31 octobre</strong>, la meilleure période étant l’été.</p>
+    <p>Les vols d’initiation se déroulent principalement le <strong>mercredi, le samedi, le dimanche</strong>, les jours fériés et pendant les vacances scolaires.</p>
+
+    <h2>Comment se vêtir ?</h2>
+    <p>Nous vous recommandons de porter une tenue décontractée et des chaussures type basket. Munissez-vous d’un bob ou d’une casquette ainsi que de lunettes de soleil. Il est important de vous protéger du soleil, surtout en été.</p>
+
+    <h2>Important – Météo</h2>
+    <p>Notre activité étant <strong>tributaire de la météo</strong>, votre baptême peut malheureusement être annulé et reporté. Ceci dans le but de vous procurer la meilleure expérience possible.</p>
+    <p><strong>Nous vous conseillons de téléphoner le jour de la réservation, vers 10h30</strong>, pour savoir si les conditions météorologiques permettent le vol envisagé et connaître l’heure indicative à laquelle vous devez venir à l’aérodrome.</p>
+
+    <h2>Informations utiles</h2>
+    <ul>
+      <li><a href="contact.html">Se rendre à l’aérodrome</a></li>
+      <li><a href="contact.html">Nous contacter</a></li>
+      <li>Brochure découverte disponible sur le site original</li>
+    </ul>
+
+    <p class="mt-2">
+      <a href="index.html" class="btn btn-outline">← Retour à l’accueil</a>
+    </p>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>CVVFR</h4>
+        <p>Aérodrome de Moret-Épisy (LFPU)</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+33650136168">+33 6 50 13 61 68</a>
+        <a href="mailto:cvvfr@free.fr">cvvfr@free.fr</a>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="index.html">Accueil</a>
+        <a href="flotte.html">Notre flotte</a>
+        <a href="ecole.html">École de pilotage</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 CVVFR — Version HTML statique. <a href="https://www.cvvfr.org/" target="_blank" rel="noopener">Site original</a>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.main-nav a').forEach(link => {
+      link.addEventListener('click', () => document.querySelector('.main-nav').classList.remove('open'));
+    });
+  </script>
+</body>
+</html>
