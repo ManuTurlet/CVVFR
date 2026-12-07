@@ -28,27 +28,12 @@
   </header>
 
   <section class="hero">
-    <div class="hero-slides" id="heroSlides">
-      <div class="hero-slide active" style="background-image: url('images/slide-wing-sky.jpg')"></div>
-      <div class="hero-slide" style="background-image: url('images/slide-wing-landscape.jpg')"></div>
-      <div class="hero-slide" style="background-image: url('images/slide-balloons.jpg')"></div>
-      <div class="hero-slide" style="background-image: url('images/slide-pilot-thumbs.jpg')"></div>
-      <div class="hero-slide" style="background-image: url('images/slide-husky-sunset.jpg')"></div>
-      <div class="hero-slide" style="background-image: url('images/slide-pilot-ask21.jpg')"></div>
-      <div class="hero-slide" style="background-image: url('images/slide-cockpit-smile.jpg')"></div>
-      <div class="hero-slide" style="background-image: url('images/slide-cockpit-view.jpg')"></div>
-      <div class="hero-slide" style="background-image: url('images/hero-bg.jpg')"></div>
-      <div class="hero-slide" style="background-image: url('images/glider1.jpg')"></div>
-      <div class="hero-slide" style="background-image: url('images/glider3.jpg')"></div>
-      <div class="hero-slide" style="background-image: url('images/glider4.jpg')"></div>
-    </div>
-    <div class="hero-overlay"></div>
     <div class="hero-content">
       <h1>Centre de Vol à Voile<br>de Fontainebleau et sa Région</h1>
       <p>Embarquez à bord d’un planeur et vivez une expérience inoubliable dans le ciel !</p>
       <a href="vol-initiation.html" class="btn">Réserver un vol d'initiation</a>
     </div>
-    <div class="hero-dots" id="heroDots"></div>
+    
   </section>
 
   <section class="section">
@@ -198,46 +183,9 @@
     });
   </script>
 
-  <script>
-    (function() {
-      const slides = document.querySelectorAll('#heroSlides .hero-slide');
-      const dotsContainer = document.getElementById('heroDots');
-      if (!slides.length) return;
+  
 
-      let current = 0;
-      let timer;
-
-      slides.forEach((_, i) => {
-        const btn = document.createElement('button');
-        btn.setAttribute('aria-label', 'Slide ' + (i + 1));
-        if (i === 0) btn.classList.add('active');
-        btn.addEventListener('click', () => goTo(i));
-        dotsContainer.appendChild(btn);
-      });
-
-      const dots = dotsContainer.querySelectorAll('button');
-
-      function goTo(index) {
-        slides[current].classList.remove('active');
-        dots[current].classList.remove('active');
-        current = index;
-        slides[current].classList.add('active');
-        dots[current].classList.add('active');
-        resetTimer();
-      }
-
-      function next() {
-        goTo((current + 1) % slides.length);
-      }
-
-      function resetTimer() {
-        clearInterval(timer);
-        timer = setInterval(next, 5000);
-      }
-
-      resetTimer();
-    })();
-  </script>
-
+  <script src="js/slideshow.js" defer></script>
+  <script src="js/parallax.js" defer></script>
 </body>
 </html>
