@@ -1,8 +1,10 @@
 /**
- * CVVFR fixed background slideshow with random Ken Burns zoom
+ * CVVFR fixed background slideshow with random Ken Burns zoom + video support
  */
 (function () {
-  const SLIDE_IMAGES = [
+  // First item can be video ({ type:'video', src }) or image string
+  const SLIDE_ITEMS = [
+    { type: 'video', src: 'images/slide-pawnee.mp4' },
     'images/slide-formation.jpg',
     'images/slide-formation-close.jpg',
     'images/slide-smile-canopy.jpg',
@@ -15,7 +17,6 @@
     'images/slide-pilot-thumbs.jpg',
     'images/slide-husky-sunset.jpg',
     'images/slide-pilot-ask21.jpg',
-    'images/slide-cockpit-smile.jpg',
     'images/slide-cockpit-view.jpg',
     'images/slide-wing-landscape.jpg',
     'images/hero-bg.jpg'
@@ -55,15 +56,37 @@
     return zooms[Math.floor(Math.random() * zooms.length)];
   }
 
+  function normalize(item) {
+    if (typeof item === 'string') return { type: 'image', src: item };
+    return item;
+  }
+
   function init() {
     const container = ensureContainer();
     container.innerHTML = '';
 
-    const slides = SLIDE_IMAGES.map((src, i) => {
+    const slides = SLIDE_ITEMS.map(function (raw, i) {
+      const item = normalize(raw);
       const el = document.createElement('div');
       el.className = 'bg-slide' + (i === 0 ? ' active' : '');
-      el.style.backgroundImage = `url('${src}')`;
-      if (i === 0) el.classList.add(randomZoomClass());
+      el.dataset.type = item.type;
+
+      if (item.type === 'video') {
+        const video = document.createElement('video');
+        video.src = item.src;
+        video.muted = true;
+        video.playsInline = true;
+        video.setAttribute('playsinline', '');
+        video.setAttribute('muted', '');
+        video.preload = 'auto';
+        video.loop = false;
+        el.appendChild(video);
+        el._video = video;
+      } else {
+        el.style.backgroundImage = "url('" + item.src + "')";
+        if (i === 0) el.classList.add(randomZoomClass());
+      }
+
       container.appendChild(el);
       return el;
     });
@@ -71,34 +94,91 @@
     let current = 0;
     let timer;
 
+    function stopVideo(slide) {
+      if (slide && slide._video) {
+        try {
+          slide._video.pause();
+          slide._video.currentTime = 0;
+        } catch (e) {}
+      }
+    }
+
+    function playVideo(slide) {
+      if (slide && slide._video) {
+        const v = slide._video;
+        v.currentTime = 0;
+        const p = v.play();
+        if (p && typeof p.catch === 'function') p.catch(function () {});
+      }
+    }
+
     function goTo(index) {
       const prev = slides[current];
       prev.classList.remove('active');
-      // keep zoom class until fade ends, then clean
-      setTimeout(() => {
+      stopVideo(prev);
+      setTimeout(function () {
         prev.className = 'bg-slide';
+        if (prev.dataset.type) prev.dataset.type = prev.dataset.type;
       }, FADE_MS);
 
       current = index;
-      const next = slides[current];
-      next.className = 'bg-slide active ' + randomZoomClass();
+      const nextSlide = slides[current];
+      if (nextSlide.dataset.type === 'video') {
+        nextSlide.className = 'bg-slide active';
+        playVideo(nextSlide);
+      } else {
+        nextSlide.className = 'bg-slide active ' + randomZoomClass();
+      }
     }
 
     function next() {
       goTo((current + 1) % slides.length);
     }
 
-    function start() {
-      clearInterval(timer);
-      timer = setInterval(next, INTERVAL_MS);
+    function scheduleNext(delay) {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        next();
+        const active = slides[current];
+        if (active.dataset.type === 'video' && active._video) {
+          const v = active._video;
+          const remaining = Math.max(500, (v.duration || 4) * 1000 - v.currentTime * 1000);
+          scheduleNext(remaining);
+        } else {
+          scheduleNext(INTERVAL_MS);
+        }
+      }, delay);
     }
 
-    start();
+    const first = slides[0];
+    if (first.dataset.type === 'video') {
+      playVideo(first);
+      const v = first._video;
+      const startCycle = function () {
+        const dur = (v.duration && isFinite(v.duration) ? v.duration : 4) * 1000;
+        scheduleNext(Math.max(1500, dur));
+      };
+      if (v.readyState >= 1) startCycle();
+      else v.addEventListener('loadedmetadata', startCycle, { once: true });
+    } else {
+      scheduleNext(INTERVAL_MS);
+    }
 
-    // Pause when tab hidden
-    document.addEventListener('visibilitychange', () => {
-      if (document.hidden) clearInterval(timer);
-      else start();
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) {
+        clearTimeout(timer);
+        stopVideo(slides[current]);
+      } else {
+        const active = slides[current];
+        if (active.dataset.type === 'video') {
+          playVideo(active);
+          const v = active._video;
+          const remaining = Math.max(500, ((v.duration || 4) - v.currentTime) * 1000);
+          scheduleNext(remaining);
+        } else {
+          scheduleNext(INTERVAL_MS);
+        }
+      }
     });
   }
 
