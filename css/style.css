@@ -983,3 +983,15 @@ table, .note {
 @media (min-width: 640px) { .hero h1 { white-space: nowrap; } }
 @media (max-width: 639px) { .hero-content { padding: 1.4rem 1rem; } }
 @media (max-width: 639px) { .hero h1 { white-space: nowrap; font-size: 4.2vw; letter-spacing: 0; } .hero { padding-left: .8rem; padding-right: .8rem; } }
+
+/* Accueil : bloc titre lumineux (fond clair à 70 %, texte foncé) */
+.hero-content {
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 10px 40px rgba(20, 60, 90, 0.25);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+}
+.hero h1 { color: var(--text-light); text-shadow: none; }
+.hero p { color: var(--text); text-shadow: none; }
+.hero .btn-outline { color: var(--accent); border-color: var(--accent); }
+.hero .btn-outline:hover { color: #fff; }
