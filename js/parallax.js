@@ -20,7 +20,7 @@
     document.querySelectorAll('.hero-content').forEach((el) => {
       el.classList.add('parallax-hero');
     });
-    document.querySelectorAll('.section-title, .page-header h1').forEach((el) => {
+    document.querySelectorAll('.section-title').forEach((el) => {
       el.classList.add('parallax-soft');
     });
   }

@@ -5,6 +5,7 @@
   // First item can be video ({ type:'video', src }) or image string
   const SLIDE_ITEMS = [
     { type: 'video', src: 'images/slide-pawnee.mp4' },
+    { type: 'video', src: 'images/slide-duo.mp4' },
     'images/slide-formation.jpg',
     'images/slide-formation-close.jpg',
     'images/slide-smile-canopy.jpg',

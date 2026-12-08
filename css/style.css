@@ -995,3 +995,103 @@ table, .note {
 .hero p { color: var(--text); text-shadow: none; }
 .hero .btn-outline { color: var(--accent); border-color: var(--accent); }
 .hero .btn-outline:hover { color: #fff; }
+
+/* Bandeau titre des pages intérieures : épaisseur réduite de 50 % */
+.page-header { padding: 1.1rem 1.5rem 0.9rem; }
+.page-header h1 { font-size: 1.7rem; margin-bottom: 0.3rem; }
+.page-header-spaced h1 { margin-bottom: 0.9rem; }
+
+/* Titres de pages : interligne sans chevauchement */
+.page-header h1 { line-height: 1.2; margin-bottom: 0.5rem; }
+.page-header p { line-height: 1.5; }
+.page-header-spaced h1 { margin-bottom: 0.9rem; }
+
+/* Accueil : logo au-dessus du bloc titre (2 cm), bloc titre un peu plus bas */
+.hero { flex-direction: column; gap: 2cm; }
+.hero-logo {
+  width: 140px; height: 140px; display: block; border-radius: 50%;
+  border: 4px solid #fff; background: #fff;
+  box-shadow: 0 8px 30px rgba(20, 60, 90, 0.35);
+}
+.hero-content { margin-top: 0; }
+@media (max-width: 639px) { .hero-logo { width: 110px; height: 110px; } .hero { gap: 1.5cm; } }
+
+/* Logo du bandeau : détouré (PNG transparent) */
+.logo img { border-radius: 50%; box-shadow: none; filter: drop-shadow(0 2px 6px rgba(20, 60, 90, 0.3)); }
+
+/* Pages intérieures : bandeau titre -> bloc titre à coins arrondis, comme l'accueil */
+.page-header {
+  max-width: 900px; margin: 1.5rem auto 1rem;
+  width: calc(100% - 2rem);
+  border-radius: 16px; border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 10px 40px rgba(20, 60, 90, 0.25);
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  padding: 1.1rem 1.5rem 1rem;
+}
+.content {
+  width: calc(100% - 2rem); border-radius: 16px;
+  margin: 0 auto 2rem; box-shadow: 0 10px 40px rgba(20, 60, 90, 0.2);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.content .note, .content .table-wrapper, .content table, .content .card,
+.content .price-card, .content .contact-card, .content .gallery img,
+.content iframe { border-radius: 12px; }
+.content .table-wrapper { overflow: hidden; }
+.content { padding-top: 1.5rem; padding-bottom: 2rem; }
+
+/* Accueil : logo dans le bloc titre (1re ligne) */
+.hero, .hero { gap: 0; }
+.hero-content .hero-logo { margin: 0 auto 1.2rem; width: 130px; height: 130px; }
+@media (max-width: 639px) { .hero { gap: 0; } .hero-content .hero-logo { width: 100px; height: 100px; } }
+
+/* Bouton Réserver : bleu du logo */
+.hero .btn { background: #0f1d3c; border-color: #0f1d3c; color: #fff; }
+.hero .btn:hover { background: #1b2f5c; border-color: #1b2f5c; }
+
+/* Blocs texte : coins arrondis, séparés de 1 cm */
+.section {
+  width: calc(100% - 2rem); max-width: 1200px; border-radius: 16px;
+  margin: 1cm auto; padding: 2.5rem 1.5rem;
+  box-shadow: 0 10px 40px rgba(20, 60, 90, 0.2);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.section[style] { padding-top: 2.5rem !important; }
+.hero { padding-bottom: 0; }
+.page-header { margin-bottom: 1cm; }
+.content { margin-bottom: 1cm; }
+.site-footer { margin-top: 0; }
+
+/* Réseaux sociaux dans le bandeau (à droite) */
+.main-nav { margin-left: auto; }
+.header-social { display: flex; align-items: center; gap: 0.4rem; }
+.header-social a {
+  display: flex; align-items: center; justify-content: center;
+  width: 38px; height: 38px; border-radius: 50%;
+  color: var(--text-light); transition: background .2s, color .2s;
+}
+.header-social a:hover { background: var(--accent); color: #fff; }
+@media (max-width: 900px) {
+  .header-inner { flex-wrap: wrap; }
+  .logo { order: 0; }
+  .header-social { order: 1; margin-left: auto; }
+  .menu-toggle { order: 2; }
+  .main-nav { order: 3; margin-left: 0; }
+}
+
+/* Accueil : bloc titre remonté, bouton bleu ciel du logo */
+.hero { padding-bottom: 8rem; }
+.hero .btn { background: #90d8f8; border-color: #90d8f8; color: #0f1d3c; }
+.hero .btn:hover { background: #ace4fb; border-color: #ace4fb; color: #0f1d3c; }
+
+/* Bouton Réserver : dégradé bleu ciel → bleu très clair, comme le logo */
+.hero .btn {
+  background: linear-gradient(180deg, #8fd3f9 0%, #9de0fb 45%, #d9f9fb 100%);
+  border-color: #8fd3f9; color: #0f1d3c;
+}
+.hero .btn:hover {
+  background: linear-gradient(180deg, #a6dffb 0%, #b4e8fc 45%, #e8fcfd 100%);
+  border-color: #a6dffb; color: #0f1d3c;
+}
+
+/* Titre d'accueil : interlettrage réduit */
+.hero h1 { letter-spacing: 0.2px; }
