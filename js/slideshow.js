@@ -94,7 +94,21 @@
     let current = 0;
     let timer;
 
-    function stopVideo(slide) {
+    // Freeze the video on its LAST frame (used as the cross-fade source
+    // towards the next picture). Rewinding happens only after the fade.
+    function freezeOnLastFrame(slide) {
+      if (slide && slide._video) {
+        const v = slide._video;
+        try {
+          v.pause();
+          if (!v.ended && v.duration && isFinite(v.duration)) {
+            v.currentTime = Math.max(0, v.duration - 0.04);
+          }
+        } catch (e) {}
+      }
+    }
+
+    function rewindVideo(slide) {
       if (slide && slide._video) {
         try {
           slide._video.pause();
@@ -115,8 +129,9 @@
     function goTo(index) {
       const prev = slides[current];
       prev.classList.remove('active');
-      stopVideo(prev);
+      freezeOnLastFrame(prev);
       setTimeout(function () {
+        rewindVideo(prev);
         prev.className = 'bg-slide';
         if (prev.dataset.type) prev.dataset.type = prev.dataset.type;
       }, FADE_MS);
@@ -167,7 +182,7 @@
     document.addEventListener('visibilitychange', function () {
       if (document.hidden) {
         clearTimeout(timer);
-        stopVideo(slides[current]);
+        if (slides[current]._video) slides[current]._video.pause();
       } else {
         const active = slides[current];
         if (active.dataset.type === 'video') {
