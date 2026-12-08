@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paiement en ligne – CVVFR</title>
+  <meta name="description" content="Payer un vol d’initiation ou créditer son compte pilote au CVVFR.">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="CVVFR – accueil"><img src="images/logo-cvvfr.jpg" alt="Logo CVVFR, Centre de Vol en Planeur de Fontainebleau et sa Région" width="52" height="52"></a>
+      <button class="menu-toggle" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰ Menu</button>
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="index.html">Accueil</a>
+        <div class="has-sub current"><button type="button" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Le club <span aria-hidden="true">▾</span></button><div class="submenu"><a href="tarifs.html">Tarifs</a><a href="flotte.html">Notre flotte</a><a href="comite-directeur.html">Comité directeur</a><a href="ecole.html">École de pilotage</a><a href="cours-bia.html">Cours BIA gratuits</a><span class="submenu-label">Infos pratiques</span><a href="contact.html">Nous téléphoner</a><a href="contact-mail.html">Nous contacter par mail</a><a href="acces.html">Se rendre à l’aérodrome</a><a href="suivi-des-vols.html">Suivi des vols</a><a href="paiement-en-ligne.html" class="active" aria-current="page">Paiement en ligne</a></div></div>
+        <div class="has-sub"><button type="button" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Stages <span aria-hidden="true">▾</span></button><div class="submenu"><a href="stages.html">Vue d’ensemble des stages</a><a href="stage-plus-25.html">Tarifs stage + 25 ans</a><a href="stage-moins-25.html">Tarifs stage – 25 ans</a><a href="elles-avec-deux-ailes.html">Elles, avec deux ailes</a></div></div>
+        <div class="has-sub"><button type="button" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Championnats <span aria-hidden="true">▾</span></button><div class="submenu"><a href="8jours.html">Les 8 Jours de Fontainebleau 2026</a></div></div>
+        <a href="vol-initiation.html">Vol d'initiation</a>
+        <a href="https://club.givav.fr/givav.php/gvsmart/" target="_blank" rel="noopener">Membres</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <h1>Paiement en ligne</h1>
+    <p>Vols d’initiation et compte pilote</p>
+  </div>
+
+  <div class="content">
+    <h2>Vol d’initiation (à soi-même ou à offrir)</h2>
+    <p>Un vol d’initiation peut être offert à un proche. Choisissez votre formule et réglez en ligne : vous recevez ensuite votre bon.</p>
+    <p style="margin: 1.5rem 0;">
+      <a href="https://club.givav.fr/givav.php/gvvi/vi/main?assoc=117701&amp;id_vi_modele=1" target="_blank" rel="noopener" class="btn">+25 ans – 150 € →</a>
+      <a href="https://club.givav.fr/givav.php/gvvi/vi/main?assoc=117701&amp;id_vi_modele=2" target="_blank" rel="noopener" class="btn" style="margin-left: 0.8rem;">−25 ans – 120 € →</a>
+    </p>
+    <p>Détails : <a href="vol-initiation.html">page Vol d’initiation</a>.</p>
+    <h2>Membres du club</h2>
+    <p>Les membres créditent leur compte pilote via l’application Smart Glide Mobile :</p>
+    <p style="margin: 1rem 0;"><a href="https://club.givav.fr/givav.php/gvsmart/main/" target="_blank" rel="noopener" class="btn btn-outline">Smart Glide Mobile →</a></p>
+    <p>Une question ? <a href="mailto:cvvfr@free.fr">cvvfr@free.fr</a></p>
+    <p class="mt-2"><a href="index.html" class="btn btn-outline">← Accueil</a></p>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>CVVFR</h4>
+        <p>Centre de Vol à Voile de Fontainebleau et sa Région</p>
+        <p>Aérodrome de Moret-Épisy (LFPU)</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+33650136168">+33 6 50 13 61 68</a>
+        <a href="mailto:cvvfr@free.fr">cvvfr@free.fr</a>
+        <p>Ouvert tous les jours de mai à septembre,<br>mercredi et samedi le reste de l’année</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="vol-initiation.html">Vol d'initiation</a>
+        <a href="flotte.html">Notre flotte</a>
+        <a href="ecole.html">École de pilotage</a>
+        <a href="acces.html">Accès</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 CVVFR — Version HTML statique. <a href="https://www.cvvfr.org/" target="_blank" rel="noopener">Site original</a>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.main-nav a').forEach(link => {
+      link.addEventListener('click', () => document.querySelector('.main-nav').classList.remove('open'));
+    });
+  </script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/slideshow.js" defer></script>
+  <script src="js/parallax.js" defer></script>
+</body>
+</html>

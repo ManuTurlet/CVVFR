@@ -11,24 +11,22 @@
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a href="index.html" class="logo">CVV<span>FR</span></a>
+      <a href="index.html" class="logo" aria-label="CVVFR – accueil"><img src="images/logo-cvvfr.jpg" alt="Logo CVVFR, Centre de Vol en Planeur de Fontainebleau et sa Région" width="52" height="52"></a>
       <button class="menu-toggle" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰ Menu</button>
-            <nav class="main-nav">
+            <nav class="main-nav" aria-label="Menu principal">
         <a href="index.html">Accueil</a>
+        <div class="has-sub current"><button type="button" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Le club <span aria-hidden="true">▾</span></button><div class="submenu"><a href="tarifs.html">Tarifs</a><a href="flotte.html">Notre flotte</a><a href="comite-directeur.html">Comité directeur</a><a href="ecole.html">École de pilotage</a><a href="cours-bia.html">Cours BIA gratuits</a><span class="submenu-label">Infos pratiques</span><a href="contact.html" class="active" aria-current="page">Nous téléphoner</a><a href="contact-mail.html">Nous contacter par mail</a><a href="acces.html">Se rendre à l’aérodrome</a><a href="suivi-des-vols.html">Suivi des vols</a><a href="paiement-en-ligne.html">Paiement en ligne</a></div></div>
+        <div class="has-sub"><button type="button" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Stages <span aria-hidden="true">▾</span></button><div class="submenu"><a href="stages.html">Vue d’ensemble des stages</a><a href="stage-plus-25.html">Tarifs stage + 25 ans</a><a href="stage-moins-25.html">Tarifs stage – 25 ans</a><a href="elles-avec-deux-ailes.html">Elles, avec deux ailes</a></div></div>
+        <div class="has-sub"><button type="button" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Championnats <span aria-hidden="true">▾</span></button><div class="submenu"><a href="8jours.html">Les 8 Jours de Fontainebleau 2026</a></div></div>
         <a href="vol-initiation.html">Vol d'initiation</a>
-        <a href="flotte.html">Notre flotte</a>
-        <a href="ecole.html">École</a>
-        <a href="stages.html">Stages</a>
-        <a href="tarifs.html">Tarifs</a>
-        <a href="8jours.html">8 Jours</a>
-        <a href="contact.html" class="active">Contact</a>
+        <a href="https://club.givav.fr/givav.php/gvsmart/" target="_blank" rel="noopener">Membres</a>
       </nav>
     </div>
   </header>
 
   <div class="page-header">
-    <h1>Contact & Accès</h1>
-    <p>Nous contacter et venir à l’aérodrome</p>
+    <h1>Nous téléphoner</h1>
+    <p>Les personnes à joindre au club</p>
   </div>
 
   <div class="content">
@@ -54,22 +52,7 @@
     <h2 style="margin-top: 3rem;">Email</h2>
     <p><a href="mailto:cvvfr@free.fr">cvvfr@free.fr</a></p>
 
-    <h2>Se rendre à l’aérodrome</h2>
-    <p>Le CVVFR se situe sur l’<strong>aérodrome de Moret-Épisy (LFPU)</strong>, à environ 75 km de Paris.</p>
-
-    <div class="card" style="margin: 1.5rem 0;">
-      <h3>Adresse</h3>
-      <p><strong>Chemin de la Vallée Droite<br>77250 Épisy</strong></p>
-      <p style="margin-top: 1rem; font-size: 0.95rem;">
-        <strong>Attention :</strong> entrez bien « chemin de la vallée droite » dans votre GPS. « Aérodrome Épisy » seul vous mènera du côté des hangars avion. L’entrée de la route menant au CVVFR est dans le village d’Épisy.
-      </p>
-    </div>
-
-    <p><strong>Important :</strong> La route qui mène à l’aérodrome est limitée à 20 km/h, fréquentée par de nombreux randonneurs et enfants. La route est sinueuse et étroite. Merci de respecter la limitation de vitesse pour la sécurité de tous.</p>
-
-    <p style="margin-top: 1.5rem;">
-      <a href="https://maps.google.fr/maps?q=Chemin+de+la+Vall%C3%A9e+Droite,+77250+%C3%89pisy" target="_blank" rel="noopener" class="btn">Voir sur Google Maps →</a>
-    </p>
+    <p><a href="acces.html">Se rendre à l’aérodrome →</a> · <a href="contact-mail.html">Nous contacter par mail →</a></p>
 
     <h2>Horaires d’ouverture</h2>
     <ul>
@@ -78,15 +61,7 @@
     </ul>
     <p>Activité dépendante de la météo.</p>
 
-    <h2>Comité directeur (extrait)</h2>
-    <ul>
-      <li><strong>Président</strong> : Denis Rousseau</li>
-      <li><strong>Vice-président</strong> : Maxence Stawski</li>
-      <li><strong>Commissaire sportif & vice-président</strong> : Franck Virol</li>
-      <li><strong>Trésorier</strong> : Denis Boehringer</li>
-      <li><strong>Secrétaire général</strong> : Franck Lefêvre</li>
-      <li><strong>Responsable pédagogique</strong> : René-Louis Gavard</li>
-    </ul>
+    <p><a href="comite-directeur.html">Voir le comité directeur →</a></p>
 
     <p class="mt-2">
       <a href="index.html" class="btn btn-outline">← Retour à l’accueil</a>
@@ -124,6 +99,7 @@
       link.addEventListener('click', () => document.querySelector('.main-nav').classList.remove('open'));
     });
   </script>
+  <script src="js/nav.js" defer></script>
   <script src="js/slideshow.js" defer></script>
   <script src="js/parallax.js" defer></script>
 </body>

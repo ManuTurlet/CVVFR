@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comité directeur – CVVFR</title>
+  <meta name="description" content="Le comité directeur du CVVFR : bureau exécutif et direction opérationnelle des vols.">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="CVVFR – accueil"><img src="images/logo-cvvfr.jpg" alt="Logo CVVFR, Centre de Vol en Planeur de Fontainebleau et sa Région" width="52" height="52"></a>
+      <button class="menu-toggle" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰ Menu</button>
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="index.html">Accueil</a>
+        <div class="has-sub current"><button type="button" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Le club <span aria-hidden="true">▾</span></button><div class="submenu"><a href="tarifs.html">Tarifs</a><a href="flotte.html">Notre flotte</a><a href="comite-directeur.html" class="active" aria-current="page">Comité directeur</a><a href="ecole.html">École de pilotage</a><a href="cours-bia.html">Cours BIA gratuits</a><span class="submenu-label">Infos pratiques</span><a href="contact.html">Nous téléphoner</a><a href="contact-mail.html">Nous contacter par mail</a><a href="acces.html">Se rendre à l’aérodrome</a><a href="suivi-des-vols.html">Suivi des vols</a><a href="paiement-en-ligne.html">Paiement en ligne</a></div></div>
+        <div class="has-sub"><button type="button" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Stages <span aria-hidden="true">▾</span></button><div class="submenu"><a href="stages.html">Vue d’ensemble des stages</a><a href="stage-plus-25.html">Tarifs stage + 25 ans</a><a href="stage-moins-25.html">Tarifs stage – 25 ans</a><a href="elles-avec-deux-ailes.html">Elles, avec deux ailes</a></div></div>
+        <div class="has-sub"><button type="button" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Championnats <span aria-hidden="true">▾</span></button><div class="submenu"><a href="8jours.html">Les 8 Jours de Fontainebleau 2026</a></div></div>
+        <a href="vol-initiation.html">Vol d'initiation</a>
+        <a href="https://club.givav.fr/givav.php/gvsmart/" target="_blank" rel="noopener">Membres</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <h1>Comité directeur</h1>
+    <p>Les responsables de votre club</p>
+  </div>
+
+  <div class="content">
+    <p>Le comité directeur du club compte 18 membres, élus en assemblée générale pour quatre ans. Il élit en son sein un bureau exécutif qui gère les affaires courantes.</p>
+    <h2>Bureau exécutif et direction opérationnelle des vols</h2>
+    <div class="table-wrapper"><table>
+      <thead><tr><th scope="col">Fonction</th><th scope="col">Nom</th></tr></thead>
+      <tbody>
+        <tr><td>Président</td><td>Denis Rousseau</td></tr>
+        <tr><td>Commissaire sportif et vice-président</td><td>Franck Virol</td></tr>
+        <tr><td>Vice-président</td><td>Maxence Stawski</td></tr>
+        <tr><td>Trésorier</td><td>Denis Boehringer</td></tr>
+        <tr><td>Secrétaire général</td><td>Franck Lefêvre</td></tr>
+        <tr><td>Secrétaire général adjoint</td><td>Adriano Barbisan</td></tr>
+        <tr><td>Responsable pédagogique</td><td>René-Louis Gavard</td></tr>
+      </tbody></table></div>
+    <p class="mt-2"><a href="index.html" class="btn btn-outline">← Accueil</a></p>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>CVVFR</h4>
+        <p>Centre de Vol à Voile de Fontainebleau et sa Région</p>
+        <p>Aérodrome de Moret-Épisy (LFPU)</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+33650136168">+33 6 50 13 61 68</a>
+        <a href="mailto:cvvfr@free.fr">cvvfr@free.fr</a>
+        <p>Ouvert tous les jours de mai à septembre,<br>mercredi et samedi le reste de l’année</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="vol-initiation.html">Vol d'initiation</a>
+        <a href="flotte.html">Notre flotte</a>
+        <a href="ecole.html">École de pilotage</a>
+        <a href="acces.html">Accès</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 CVVFR — Version HTML statique. <a href="https://www.cvvfr.org/" target="_blank" rel="noopener">Site original</a>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.main-nav a').forEach(link => {
+      link.addEventListener('click', () => document.querySelector('.main-nav').classList.remove('open'));
+    });
+  </script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/slideshow.js" defer></script>
+  <script src="js/parallax.js" defer></script>
+</body>
+</html>
