@@ -868,3 +868,8 @@ h1, h2, h3, h4, p, li, a, span, td, th, label, strong, em,
 .section-title, .label, .desc, .amount, .value, .role {
   opacity: 1;
 }
+
+/* Tarifs : plus d'espace entre le titre et le sous-titre */
+.page-header-spaced h1 { margin-bottom: 1.2rem; }
+.page-header-spaced p { line-height: 1.7; }
+.sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
