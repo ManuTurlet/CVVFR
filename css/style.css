@@ -1150,3 +1150,7 @@ table, .note {
   .partner-logos { grid-template-columns: repeat(2, 1fr); gap: 1.5rem 1.2rem; }
   .partner-logos img { max-width: 140px; height: 70px; }
 }
+
+/* Photo dans un bloc de contenu */
+.content-photo { margin: 2rem 0; }
+.content-photo img { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 8px 30px rgba(20, 60, 90, 0.2); }
