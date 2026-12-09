@@ -1137,3 +1137,15 @@ table, .note {
   .main-nav { align-items: stretch; }
   .main-nav > a { display: block; text-align: left; }
 }
+
+/* Nos partenaires */
+.partner-logos {
+  list-style: none; margin: 1.5rem 0 0; padding: 0;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: 1.5rem 3rem;
+}
+.partner-logos img { display: block; height: 90px; width: auto; max-width: 200px; object-fit: contain; }
+@media (max-width: 639px) {
+  .partner-logos { gap: 1.2rem 2rem; }
+  .partner-logos img { height: 64px; max-width: 42vw; }
+}
