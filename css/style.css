@@ -1,9 +1,9 @@
 /* CVVFR Static Site - Inspired by original design */
 :root {
   --bg-dark: #eaf4fb;
-  --bg-panel: rgba(255, 255, 255, 0.7);
-  --bg-footer: rgba(255, 255, 255, 0.7);
-  --bg-card: rgba(255, 255, 255, 0.7);
+  --bg-panel: rgba(255, 255, 255, 0.65);
+  --bg-footer: rgba(255, 255, 255, 0.65);
+  --bg-card: rgba(255, 255, 255, 0.65);
   --bg-card-hover: rgba(255, 255, 255, 0.85);
   --accent: #0078a3;
   --accent-hover: #005f82;
@@ -923,7 +923,7 @@ h1, h2, h3, h4, p, li, a, span, td, th, label, strong, em,
 
 .section, .content, .site-footer { background-color: var(--bg-panel); }
 .page-header {
-  background: rgba(255, 255, 255, 0.7) !important;
+  background: rgba(255, 255, 255, 0.65) !important;
   background-image: none !important;
   border-bottom: 1px solid rgba(20, 60, 90, 0.1);
 }
@@ -986,7 +986,7 @@ table, .note {
 
 /* Accueil : bloc titre lumineux (fond clair à 70 %, texte foncé) */
 .hero-content {
-  background: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.65);
   border: 1px solid rgba(255, 255, 255, 0.8);
   box-shadow: 0 10px 40px rgba(20, 60, 90, 0.25);
   -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
