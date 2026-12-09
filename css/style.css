@@ -1154,3 +1154,15 @@ table, .note {
 /* Photo dans un bloc de contenu */
 .content-photo { margin: 2rem 0; }
 .content-photo img { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 8px 30px rgba(20, 60, 90, 0.2); }
+
+/* Accueil : message de bienvenue, bleu marine des lettres du logo */
+.hero-welcome {
+  font-size: 1.9rem; font-weight: 800; letter-spacing: 0.3px; line-height: 1.2;
+  margin: 0 0 0.6rem; color: #0f1d3c !important; text-shadow: none !important;
+}
+@media (max-width: 639px) { .hero-welcome { font-size: 6.2vw; } }
+
+/* Galerie de 4 photos */
+.gallery-4 { grid-template-columns: repeat(2, 1fr); }
+.gallery-4 img { height: 200px; }
+@media (min-width: 900px) { .gallery-4 { grid-template-columns: repeat(4, 1fr); } .gallery-4 img { height: 170px; } }
