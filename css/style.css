@@ -1138,14 +1138,15 @@ table, .note {
   .main-nav > a { display: block; text-align: left; }
 }
 
-/* Nos partenaires */
+/* Nos partenaires : grille régulière, logos centrés dans des cellules de même taille */
 .partner-logos {
-  list-style: none; margin: 1.5rem 0 0; padding: 0;
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
-  gap: 1.5rem 3rem;
+  list-style: none; margin: 2rem auto 0; padding: 0; max-width: 900px;
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem 2rem; align-items: center; justify-items: center;
 }
-.partner-logos img { display: block; height: 90px; width: auto; max-width: 200px; object-fit: contain; }
+.partner-logos li { width: 100%; display: flex; align-items: center; justify-content: center; }
+.partner-logos img { display: block; width: 100%; max-width: 190px; height: 90px; object-fit: contain; object-position: center; }
 @media (max-width: 639px) {
-  .partner-logos { gap: 1.2rem 2rem; }
-  .partner-logos img { height: 64px; max-width: 42vw; }
+  .partner-logos { grid-template-columns: repeat(2, 1fr); gap: 1.5rem 1.2rem; }
+  .partner-logos img { max-width: 140px; height: 70px; }
 }
