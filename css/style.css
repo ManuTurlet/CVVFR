@@ -1095,3 +1095,16 @@ table, .note {
 
 /* Titre d'accueil : interlettrage réduit */
 .hero h1 { letter-spacing: 0.2px; }
+
+/* Formulaire d'inscription (envoi par e-mail) */
+.form fieldset { border: 1px solid rgba(20, 60, 90, 0.15); border-radius: 12px; padding: 1rem 1.2rem 0.4rem; margin: 0 0 1.2rem; background: rgba(255, 255, 255, 0.5); }
+.form legend { font-weight: 700; padding: 0 0.5rem; color: var(--text-light); }
+.field { display: flex; flex-direction: column; margin-bottom: 0.9rem; }
+.field label { font-weight: 600; margin-bottom: 0.3rem; font-size: 0.95rem; }
+.field input, .field select {
+  font: inherit; padding: 0.6rem 0.8rem; border: 1px solid rgba(20, 60, 90, 0.3);
+  border-radius: 8px; background: #fff; color: var(--text-light);
+}
+.field input:focus, .field select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.check { display: flex; gap: 0.6rem; align-items: flex-start; margin: 1rem 0; }
+.check input { margin-top: 0.3rem; }

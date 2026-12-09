@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription – Les 8 Jours de Fontainebleau 2027 – CVVFR</title>
+  <meta name="description" content="Inscription au championnat Les 8 Jours de Fontainebleau 2027 – Juillet 2027. Tarifs et formulaire.">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="CVVFR – accueil"><img src="images/logo-cvvfr.png" alt="Logo CVVFR, Centre de Vol en Planeur de Fontainebleau et sa Région" width="52" height="52"></a>
+      <button class="menu-toggle" onclick="document.querySelector('.main-nav').classList.toggle('open')">☰ Menu</button>
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="index.html">Accueil</a>
+        <div class="has-sub"><button type="button" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Le club <span aria-hidden="true">▾</span></button><div class="submenu"><a href="tarifs.html">Tarifs</a><a href="flotte.html">Notre flotte</a><a href="comite-directeur.html">Comité directeur</a><a href="ecole.html">École de pilotage</a><a href="cours-bia.html">Cours BIA gratuits</a><span class="submenu-label">Infos pratiques</span><a href="contact.html">Nous téléphoner</a><a href="contact-mail.html">Nous contacter par mail</a><a href="acces.html">Se rendre à l’aérodrome</a><a href="suivi-des-vols.html">Suivi des vols</a><a href="paiement-en-ligne.html">Paiement en ligne</a></div></div>
+        <div class="has-sub"><button type="button" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Stages <span aria-hidden="true">▾</span></button><div class="submenu"><a href="stages.html">Vue d’ensemble des stages</a><a href="stage-plus-25.html">Tarifs stage + 25 ans</a><a href="stage-moins-25.html">Tarifs stage – 25 ans</a><a href="elles-avec-deux-ailes.html">Elles, avec deux ailes</a></div></div>
+        <div class="has-sub current"><button type="button" class="sub-toggle" aria-haspopup="true" aria-expanded="false">Championnats <span aria-hidden="true">▾</span></button><div class="submenu"><a href="8jours.html" class="active" aria-current="page">Les 8 Jours de Fontainebleau 2027</a></div></div>
+        <a href="vol-initiation.html">Vol d'initiation</a>
+        <a href="https://club.givav.fr/givav.php/gvsmart/" target="_blank" rel="noopener">Membres</a>
+      </nav>
+      <div class="header-social">
+        <a href="https://www.instagram.com/cvvfr.planeur.moret/" target="_blank" rel="noopener" aria-label="Instagram CVVFR" title="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.facebook.com/CvvfrPlaneurMoret/?locale=fr_FR" target="_blank" rel="noopener" aria-label="Facebook CVVFR" title="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M13.5 21.5v-8h2.7l.4-3.200h-3.100V8.300c0-.9.3-1.500 1.600-1.500h1.700V3.900c-.3 0-1.300-.1-2.400-.1-2.400 0-4.100 1.500-4.100 4.200v2.300H7.600v3.200h2.700v8z"/></svg></a>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <h1>Inscription – Les 8 Jours de Fontainebleau 2027</h1>
+    <p>Championnat 2027 — Juillet 2027</p>
+  </div>
+
+  <div class="content">
+    <div class="note" style="font-size: 1.05rem;">
+      <strong>Juillet 2027</strong> — Aérodrome de Moret-Épisy (LFPU)<br>
+      Inscriptions limitées à <strong>35 machines</strong>. Deux classes : <strong>OPEN</strong> et <strong>CLUB</strong> (l’organisation peut les fusionner selon le nombre de participants).
+    </div>
+
+    <h2>Tarifs d’inscription</h2>
+    <div class="price-grid">
+      <div class="price-card"><div class="label">Inscription +25 ans</div><div class="amount">190 €</div></div>
+      <div class="price-card"><div class="label">Inscription −25 ans</div><div class="amount">130 €</div></div>
+      <div class="price-card"><div class="label">Par remorqué</div><div class="amount">50 €</div><div class="desc">40 € pour les −25 ans</div></div>
+    </div>
+
+    <h2>Formulaire d’inscription</h2>
+    <p>Remplissez le formulaire ci-dessous : il prépare un e-mail adressé au club, que vous n’avez plus qu’à envoyer. Les champs marqués * sont obligatoires.</p>
+    <form id="inscription" class="form" action="#" novalidate>
+      <fieldset><legend>Pilote</legend>
+      <div class="field"><label for="nom">Nom *</label><input id="nom" name="nom" type="text" required placeholder=""></div>
+      <div class="field"><label for="prenom">Prénom *</label><input id="prenom" name="prenom" type="text" required placeholder=""></div>
+      <div class="field"><label for="email">E-mail *</label><input id="email" name="email" type="email" required placeholder=""></div>
+      <div class="field"><label for="tel">Téléphone *</label><input id="tel" name="tel" type="tel" required placeholder=""></div>
+      <div class="field"><label for="club">Club *</label><input id="club" name="club" type="text" required placeholder=""></div>
+      <div class="field"><label for="age">Catégorie d’âge *</label><select id="age" name="age" required><option value="">Choisir…</option><option>+25 ans (190 €)</option><option>−25 ans (130 €)</option></select></div>
+      <div class="field"><label for="classe">Classe *</label><select id="classe" name="classe" required><option value="">Choisir…</option><option>OPEN</option><option>CLUB</option></select></div>
+      </fieldset>
+      <fieldset><legend>Planeur</legend>
+      <div class="field"><label for="planeur">Type de planeur *</label><input id="planeur" name="planeur" type="text" required placeholder=""></div>
+      <div class="field"><label for="immat">Immatriculation *</label><input id="immat" name="immat" type="text" required placeholder=""></div>
+      <div class="field"><label for="concours">Numéro de concours *</label><input id="concours" name="concours" type="text" required placeholder=""></div>
+      <div class="field"><label for="enregistreur">Type d’enregistreur de vol *</label><input id="enregistreur" name="enregistreur" type="text" required placeholder=""></div>
+      <div class="field"><label for="igc">Identifiant IGC *</label><input id="igc" name="igc" type="text" required placeholder=""></div>
+      </fieldset>
+      <fieldset><legend>Logistique</legend>
+      <div class="field"><label for="voiture">Immatriculation de la voiture de dépannage</label><input id="voiture" name="voiture" type="text" placeholder=""></div>
+      <div class="field"><label for="heberg">Hébergement souhaité</label><select id="heberg" name="heberg"><option value="">Choisir…</option><option>Camping sur place</option><option>Gîte aux alentours</option><option>Autre / aucun</option></select></div>
+      <div class="field"><label for="remorques">Nombre de remorqués prévus (50 € l’unité)</label><input id="remorques" name="remorques" type="number" min="0" placeholder="ex. 10"></div>
+      </fieldset>
+      <label class="check"><input type="checkbox" id="engagement" required> <span>Je m’engage sur l’honneur à être en règle avec l’administration en ce qui concerne ma licence de pilote, les papiers de mon planeur, ainsi que la licence assurance FFVP. *</span></label>
+      <p><button type="submit" class="btn">Préparer mon e-mail d’inscription →</button></p>
+      <p id="msg" role="status" class="note" hidden></p>
+    </form>
+    <p>Vous pouvez aussi nous écrire directement : <a href="mailto:cvvfr@free.fr?subject=Inscription%208%20Jours%20de%20Fontainebleau%202027">cvvfr@free.fr</a> · <a href="tel:+33650136168">+33 6 50 13 61 68</a></p>
+
+    <h2>Suivi en ligne et logement</h2>
+    <p>Suivez les inscriptions et les épreuves sur <strong>Soaringspot</strong>. Logement : camping sur place avec sanitaires et cuisine (tarifs à demander au club) ou gîtes aux alentours.</p>
+
+    <p class="mt-2">
+      <a href="8jours.html" class="btn btn-outline">← Les 8 Jours de Fontainebleau</a>
+    </p>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>CVVFR</h4>
+        <p>Aérodrome de Moret-Épisy (LFPU)</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+33650136168">+33 6 50 13 61 68</a>
+        <a href="mailto:cvvfr@free.fr">cvvfr@free.fr</a>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="flotte.html">Notre flotte</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 CVVFR — Version HTML statique. <a href="https://www.cvvfr.org/" target="_blank" rel="noopener">Site original</a>
+    </div>
+  </footer>
+
+
+  <script>
+    document.getElementById('inscription').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var f = e.target, msg = document.getElementById('msg');
+      if (!f.checkValidity()) { f.reportValidity(); return; }
+      var rows = [['Nom','nom'],['Prénom','prenom'],['E-mail','email'],['Téléphone','tel'],['Club','club'],['Catégorie d’âge','age'],['Classe','classe'],['Type de planeur','planeur'],['Immatriculation','immat'],['Numéro de concours','concours'],['Enregistreur','enregistreur'],['Identifiant IGC','igc'],['Voiture de dépannage','voiture'],['Hébergement','heberg'],['Remorqués prévus','remorques']];
+      var body = 'Inscription Les 8 Jours de Fontainebleau 2027 (Juillet 2027)\n\n' +
+        rows.map(function (r) { return r[0] + ' : ' + (f.elements[r[1]].value || '-'); }).join('\n') +
+        '\n\nJe m’engage sur l’honneur à être en règle (licence de pilote, papiers du planeur, licence assurance FFVP).';
+      var url = 'mailto:cvvfr@free.fr?subject=' + encodeURIComponent('Inscription 8 Jours de Fontainebleau 2027') + '&body=' + encodeURIComponent(body);
+      msg.hidden = false;
+      msg.textContent = 'Votre application de messagerie va s’ouvrir. Si rien ne se passe, écrivez à cvvfr@free.fr avec ces informations.';
+      window.location.href = url;
+    });
+  </script>
+  <script>
+    document.querySelectorAll('.main-nav a').forEach(link => {
+      link.addEventListener('click', () => document.querySelector('.main-nav').classList.remove('open'));
+    });
+  </script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/slideshow.js" defer></script>
+  <script src="js/parallax.js" defer></script>
+</body>
+</html>
