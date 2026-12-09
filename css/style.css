@@ -1108,3 +1108,47 @@ table, .note {
 .field input:focus, .field select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 .check { display: flex; gap: 0.6rem; align-items: flex-start; margin: 1rem 0; }
 .check input { margin-top: 0.3rem; }
+
+/* Retours à la ligne propres : actifs uniquement sur mobile */
+.mbr { display: none; }
+
+/* Menu déroulant (mobile) : sous-menus alignés à gauche */
+@media (max-width: 900px) {
+  .main-nav a, .sub-toggle, .submenu a, .submenu-label { text-align: left; justify-content: flex-start; }
+  .submenu a, .submenu-label { display: block; }
+}
+
+/* ===== Accueil – version mobile ===== */
+@media (max-width: 768px) {
+  .mbr { display: inline; }
+
+  /* fond dégradé bleu du logo */
+  body.home {
+    background: linear-gradient(180deg, #8fd3f9 0%, #b4e6fb 40%, #d9f9fb 100%) fixed;
+    background-color: #d9f9fb;
+  }
+
+  /* diaporama entier (sans recadrage), en haut de page sous le bandeau */
+  body.home { display: flex; flex-direction: column; }
+  body.home .site-header { order: -2; }
+  body.home .bg-slides {
+    order: -1; position: relative; inset: auto; width: 100%; height: auto;
+    aspect-ratio: 16 / 9; overflow: hidden; background: transparent; z-index: 1;
+  }
+  body.home .bg-slides-overlay { display: none; }
+  body.home .bg-slide {
+    inset: 0; width: 100%; height: 100%; background-size: contain;
+    animation: none !important; transform: none !important;
+  }
+  body.home .bg-slide video { object-fit: contain; }
+
+  /* bloc titre */
+  body.home .hero { min-height: 0 !important; padding: 1.2rem 1rem 0; }
+  body.home .hero-content { padding: 1.4rem 0.9rem; }
+  body.home .hero p { font-size: 3.6vw; line-height: 1.5; margin-bottom: 1.5rem; }
+  body.home .section-title h2 { font-size: 5.6vw; line-height: 1.25; }
+}
+@media (max-width: 900px) {
+  .main-nav { align-items: stretch; }
+  .main-nav > a { display: block; text-align: left; }
+}
