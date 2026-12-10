@@ -1224,3 +1224,13 @@ table, .note {
   .content td:not(:first-child), .content th:not(:first-child) { white-space: normal; padding-left: .45rem; padding-right: .45rem; font-size: .95rem; }
   .content td small { display: block; font-size: .72rem; }
 }
+
+/* Tarifs mobile : rien ne doit être coupé, même sur petits écrans */
+@media (max-width: 639px) {
+  .content .table-wrapper { overflow-x: auto; }
+  .content td, .content th { padding: .6rem .4rem; font-size: .9rem; }
+  .content td:first-child, .content th:first-child { padding-left: .6rem; overflow-wrap: anywhere; }
+  .content td:not(:first-child), .content th:not(:first-child) { padding-left: .3rem; padding-right: .3rem; font-size: .9rem; }
+  .content td small { font-size: .68rem; }
+}
+@media (max-width: 359px) { .content td, .content th, .content td:not(:first-child) { font-size: .82rem; } .content td small { font-size: .62rem; } }
