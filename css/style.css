@@ -1218,3 +1218,9 @@ table, .note {
 
 /* Mobile : « Réservez et envolez-vous ! » plus petit */
 @media (max-width: 639px) { .section-title p.tagline { font-size: 1em; } }
+
+/* Tarifs : un prix ne se coupe jamais ; colonnes de prix compactes sur mobile */
+@media (max-width: 639px) {
+  .content td:not(:first-child), .content th:not(:first-child) { white-space: normal; padding-left: .45rem; padding-right: .45rem; font-size: .95rem; }
+  .content td small { display: block; font-size: .72rem; }
+}
