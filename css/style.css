@@ -1166,3 +1166,34 @@ table, .note {
 .gallery-4 { grid-template-columns: repeat(2, 1fr); }
 .gallery-4 img { height: 200px; }
 @media (min-width: 900px) { .gallery-4 { grid-template-columns: repeat(4, 1fr); } .gallery-4 img { height: 170px; } }
+
+/* Témoignages : vignettes rondes */
+.avatar {
+  display: block; width: 88px; height: 88px; margin: 0 auto 1rem;
+  border-radius: 50%; object-fit: cover; border: 3px solid #fff;
+  box-shadow: 0 4px 14px rgba(20, 60, 90, 0.3);
+}
+.avatar-logo { object-fit: contain; background: #fff; border-width: 2px; }
+
+/* Accueil : typo condensée du logo (Oswald) */
+.hero-welcome { font-family: "Oswald", "Arial Narrow", Impact, sans-serif; font-size: 3.8rem; font-weight: 700; letter-spacing: 1px; line-height: 1.1; }
+.hero h1 { font-family: "Oswald", "Arial Narrow", Impact, sans-serif; font-weight: 700; letter-spacing: 0.5px; }
+.hero .hero-lead { font-weight: 700; }
+@media (max-width: 639px) { .hero-welcome { font-size: 12.4vw; } .hero h1 { font-size: 5.4vw; } }
+
+/* Accueil : inter-lettrage du bloc titre augmenté */
+.hero-welcome { letter-spacing: 3px; }
+.hero h1 { letter-spacing: 2px; }
+@media (max-width: 639px) { .hero-welcome { letter-spacing: 1.5px; } .hero h1 { letter-spacing: 1px; } }
+
+/* Accueil : plus d'espace entre le logo et « Bienvenue » */
+.hero-welcome { margin-top: 1.5rem; }
+@media (max-width: 639px) { .hero-welcome { margin-top: 1rem; } }
+
+/* Accueil : espace logo / « Bienvenue » doublé (2,7rem -> 5,4rem) */
+.hero-welcome { margin-top: 4.2rem; }
+@media (max-width: 639px) { .hero-welcome { margin-top: 3.2rem; } }
+
+/* Accueil : espace sous le logo réduit, Bienvenue plus proche du titre */
+.hero-welcome { margin-top: 3rem; margin-bottom: 0.1rem; }
+@media (max-width: 639px) { .hero-welcome { margin-top: 2.2rem; } }
