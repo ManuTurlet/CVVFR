@@ -1215,3 +1215,6 @@ table, .note {
 
 /* Accueil : « Réservez et envolez-vous ! » réduit encore de 20 % (1.6em -> 1.28em) */
 .section-title p.tagline { font-size: 1.28em; }
+
+/* Mobile : « Réservez et envolez-vous ! » plus petit */
+@media (max-width: 639px) { .section-title p.tagline { font-size: 1em; } }
