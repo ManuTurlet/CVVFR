@@ -1197,3 +1197,9 @@ table, .note {
 /* Accueil : espace sous le logo réduit, Bienvenue plus proche du titre */
 .hero-welcome { margin-top: 3rem; margin-bottom: 0.1rem; }
 @media (max-width: 639px) { .hero-welcome { margin-top: 2.2rem; } }
+
+/* Accueil : « Réservez et envolez-vous ! » en taille doublée */
+.section-title p.tagline { font-size: 2em; line-height: 1.25; max-width: 100%; }
+
+/* Accueil : « Réservez et envolez-vous ! » réduit de 20 % (2em -> 1.6em) */
+.section-title p.tagline { font-size: 1.6em; }
