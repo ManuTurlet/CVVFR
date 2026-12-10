@@ -1212,3 +1212,6 @@ table, .note {
 
 /* Accueil : Bienvenue encore plus proche du titre (3e réglage) */
 .hero-welcome { margin-bottom: -1.6rem; }
+
+/* Accueil : « Réservez et envolez-vous ! » réduit encore de 20 % (1.6em -> 1.28em) */
+.section-title p.tagline { font-size: 1.28em; }
